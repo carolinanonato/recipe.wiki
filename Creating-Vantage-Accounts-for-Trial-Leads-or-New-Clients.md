@@ -159,16 +159,18 @@ Once you've confirmed everything is set, send the client the following email:
 
 **Subject:** Welcome to ClearBlue Vantage
 
-Hello [Client First Name],  
-
-Welcome to ClearBlue Vantage - your entry to all things carbon markets!  
-
-You can log in to Vantage using the button on the upper right-hand corner of ClearBlue Markets' home page, or bookmark this [direct link](https://vantage.clearbluemarkets.com).  
-
-If you have any issues, please contact me via **cnonato@clearbluemarkets.com** for assistance.  
-
-Best Regards,  
-Carolina
+> **Subject:** Welcome to ClearBlue Vantage  
+>  
+> Hello [Client First Name],  
+>  
+> Welcome to **ClearBlue Vantage** - your entry to all things carbon markets!  
+>  
+> You can log in to Vantage using the button on the upper right-hand corner of ClearBlue Markets' home page, or bookmark this [direct link](https://vantage.clearbluemarkets.com).  
+>  
+> If you have any issues, please contact me via **cnonato@clearbluemarkets.com** for assistance.  
+>  
+> Best Regards,  
+> Carolina
 
 ### **3. Inform the Staff Member**  
 After sending the email, inform the staff member who made the request that the account setup is complete. If applicable, open a task to remove the trial when the trial period ends.
