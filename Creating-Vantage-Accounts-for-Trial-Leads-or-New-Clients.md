@@ -147,11 +147,40 @@ By following these steps, the users will be correctly subscribed to the newslett
 
 ## **Step 3: Support and Communication**
 
-### **1. Verify Permissions**
-- Confirm all permissions and subscriptions are correctly set up for products and markets.
+Once the client’s account is set up, it’s important to ensure they have the correct permissions and subscriptions before sending them the welcome email.
 
-### **2. Notify the Client**
-Send the following email:
+### **1. Verify Permissions and Subscriptions**  
+Before sending the email, confirm the following:
+- The client has access to the correct **products**.
+- The client is subscribed to the appropriate **markets**.
 
-**Subject:** Welcome to ClearBlue Vantage  
+### **2. Send the Welcome Email**  
+Once you've confirmed everything is set, send the client the following email:
 
+**Subject:** Welcome to ClearBlue Vantage
+
+Hello [Client First Name],  
+
+Welcome to ClearBlue Vantage - your entry to all things carbon markets!  
+
+You can log in to Vantage using the button on the upper right-hand corner of ClearBlue Markets' home page, or bookmark this [direct link](https://vantage.clearbluemarkets.com).  
+
+If you have any issues, please contact me via **cnonato@clearbluemarkets.com** for assistance.  
+
+Best Regards,  
+Carolina
+
+### **3. Inform the Staff Member**  
+After sending the email, inform the staff member who made the request that the account setup is complete. If applicable, open a task to remove the trial when the trial period ends.
+
+### **4. Removing Access After Trial**  
+When the trial period is over, follow these steps to remove access:
+
+1. **In HubSpot:**
+   - Remove all **Paid Services**, **Paid Products**, and **Market Trials** for both the Company and the Contacts.
+   - Change the **"Vantage Trial"** or **"Active Client"** field to **No**, if applicable.
+
+2. **In Vantage:**
+   - Delete both the **Company** and the **Users** from the system.
+
+By following these steps, you’ll ensure proper communication with the client and make sure their account is correctly managed.
